@@ -1,4 +1,4 @@
-![ASCII grass swaying in the wind](assets/banner.gif)
+![ASCII grass swaying in the wind](assets/banner.webp)
 
 I build products end to end, from AI agents to the last pixel.
 
@@ -11,6 +11,7 @@ I build products end to end, from AI agents to the last pixel.
       />
       <img src="assets/button-site-light.svg" alt="svidware.com" /></picture
   ></a>
+  &ensp;
   <a href="mailto:contact@svidware.com"
     ><picture>
       <source
