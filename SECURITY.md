@@ -1,30 +1,15 @@
-# Security policy
+# Security Policy
 
-This page covers which versions of this profile are supported, how to report a vulnerability, and what is in scope.
+## Supported Versions
 
-## Supported versions
+| Version | Supported          |
+| ------- | ------------------ |
+| `main`  | :white_check_mark: |
 
-| Version | Supported |
-| ------- | --------- |
-| `main`  | Yes       |
+## Reporting a Vulnerability
 
-## Reporting a vulnerability
+To report a security issue, use [GitHub private vulnerability reporting](https://github.com/imsvidskiy/imsvidskiy/security/advisories/new) with a description of the issue, the steps you took to create the issue, the affected commit, and, if known, mitigations for the issue. Do not report it in a public issue.
 
-Report a vulnerability through [GitHub private vulnerability reporting](https://github.com/imsvidskiy/imsvidskiy/security/advisories/new). Don't open a public issue, pull request, or discussion for a security problem.
+You will get a response within 3 working days. If the issue is confirmed as a vulnerability, a security advisory will be published. This project follows a 90 day disclosure timeline.
 
-Include what helps reproduce and assess the issue:
-
-- Steps to reproduce, or a proof of concept.
-- The impact you expect.
-
-You receive an acknowledgment within three business days and a triage decision within seven business days. A confirmed vulnerability is fixed on `main` and disclosed in a GitHub security advisory that credits you, unless you ask otherwise. Keep the report private until the advisory is published.
-
-## Scope
-
-In scope:
-
-- The README and the images in `assets/`.
-
-Out of scope:
-
-- Linked websites and social accounts.
+If you have questions about reporting security issues, email contact@svidware.com.
