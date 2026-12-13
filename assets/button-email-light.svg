@@ -1,0 +1,24 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="42.75"
+  height="38"
+  viewBox="0 0 54 48"
+  role="img"
+  aria-label="Email"
+>
+  <rect
+    width="54"
+    height="48"
+    rx="8"
+    fill="#080e0a"
+  />
+  <path d="M10.06 19C10.29 17.98 11.2 17.25 12.25 17.25H25.75C26.8 17.25 27.71 17.98 27.94 19L19 24.47L10.06 19ZM10 20.28V28.28L16.53 24.27L10 20.28ZM17.61 24.93 10.21 29.46C10.59 30.25 11.38 30.75 12.25 30.75H25.75C26.62 30.75 27.41 30.25 27.78 29.46L20.39 24.93L19 25.78L17.61 24.93ZM21.47 24.27 28 28.28V20.28L21.47 24.27Z" fill="#ffffff" />
+  <path
+    d="M35 28.5L44 19.5M37.34 19.5H44V26.16"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

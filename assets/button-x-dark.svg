@@ -1,0 +1,24 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="41.17"
+  height="38"
+  viewBox="0 0 52 48"
+  role="img"
+  aria-label="X"
+>
+  <rect
+    width="52"
+    height="48"
+    rx="8"
+    fill="#ffffff"
+  />
+  <path d="M19.49 22.77 25.32 16H23.94L18.88 21.88L14.83 16H10.17L16.28 24.9L10.17 32H11.55L16.9 25.79L21.17 32H25.83L19.49 22.77ZM17.6 24.97 16.98 24.09 12.05 17.04H14.17L18.15 22.73L18.77 23.61L23.94 31.01H21.82L17.6 24.97Z" fill="#080e0a" />
+  <path
+    d="M33 28.5L42 19.5M35.34 19.5H42V26.16"
+    fill="none"
+    stroke="#080e0a"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
