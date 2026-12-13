@@ -11,12 +11,30 @@
     fill="#262c36"
   />
 
-  <path
-    fill="none"
-    stroke="#f0f6fc"
-    stroke-width="1.9"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-    d="M33.5 19.25 24.96 24.69C24.37 25.03 23.64 25.03 23.05 24.69L14.5 19.25M16.4 16.4H31.6C32.65 16.4 33.5 17.25 33.5 18.3V29.7C33.5 30.75 32.65 31.6 31.6 31.6H16.4C15.35 31.6 14.5 30.75 14.5 29.7V18.3C14.5 17.25 15.35 16.4 16.4 16.4Z"
+  <mask id="flap">
+    <rect
+      width="48"
+      height="48"
+      fill="#fff"
+    />
+
+    <path
+      fill="none"
+      stroke="#000"
+      stroke-width="1.9"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M13.2 16 24 24.4 34.8 16"
+    />
+  </mask>
+
+  <rect
+    x="14"
+    y="16"
+    width="20"
+    height="16"
+    rx="2.4"
+    fill="#f0f6fc"
+    mask="url(#flap)"
   />
 </svg>
