@@ -1,4 +1,4 @@
-![ASCII grass swaying in the wind; a gust presses the name svidskiy into it](assets/banner.webp)
+[![ASCII grass swaying in the wind; a gust presses the name svidskiy into it](assets/banner.webp)](https://svidware.com)
 
 I build products end to end, from AI agents to the last pixel.
 
